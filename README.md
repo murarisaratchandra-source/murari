@@ -104,7 +104,7 @@ My learning approach emphasizes theoretical understanding, mathematical derivati
 
 ## Connect With Me
 
-- GitHub: https://github.com/murarisaratchandr
+- GitHub: https://github.com/murarisaratchandra
 - LinkedIn: www.linkedin.com/murari-sarat-chandra-uppala-425723385
 - Email: murarisaratchandra@gmail.com
 
